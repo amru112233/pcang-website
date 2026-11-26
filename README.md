@@ -1,19 +1,21 @@
-# P&Cang Website — Konsep Kewirausahaan
+# P&Cang Website
 
-Website satu halaman (single-page) untuk konsep bisnis P&Cang, agensi social media dan digital marketing yang berfokus pada industri konstruksi.
+Website satu halaman untuk P&Cang, agensi media sosial yang berfokus pada konstruksi, teknik sipil, arsitektur, dan desain interior.
 
 ## Cara membuka
-1. Unduh dan ekstrak file ZIP.
-2. Buka folder `pcang-website`.
-3. Klik dua kali `index.html`, atau buka file tersebut melalui browser (Chrome, Edge, Firefox).
 
-Website memakai HTML, CSS, dan JavaScript biasa; tidak memerlukan instalasi, server, atau koneksi internet untuk menampilkan desain.
+1. Simpan `index.html` dan folder `assets` pada lokasi yang sama.
+2. Buka `index.html` dengan Chrome, Edge, Firefox, atau browser lain.
 
-## Catatan sebelum dipublikasikan
-- Formulir saat ini adalah demo front-end. Saat dikirim, formulir mengunduh ringkasan ke file `.txt`; data belum dikirim ke email atau server.
-- Informasi harga, nomor WhatsApp, email bisnis, dan tautan media sosial belum ditambahkan karena belum tersedia pada materi kelompok.
-- Bagian “Contoh konsep karya” merupakan ilustrasi konsep, bukan portofolio klien yang sudah dikerjakan.
-- Periksa kembali nama merek, logo final, informasi layanan, dan klaim sebelum website dipakai sebagai kanal bisnis sungguhan.
+Website menggunakan HTML, CSS, dan JavaScript biasa. Tidak perlu instalasi atau server.
 
-## Struktur
-- `index.html` — seluruh tampilan, gaya, dan interaksi website.
+## Isi website
+
+- Profil dan positioning P&Cang yang mengikuti KWH MVP.
+- Empat pilar konten: progress proyek, edukasi material dan teknis, before-after, serta behind the scenes dan K3.
+- Paket layanan bulanan dan video milestone proyek.
+- Tombol chat yang membuka WhatsApp di nomor 0877 3852 3495.
+
+Logo berada di `assets/logo-pcang.jpg` dan harus tetap berada di folder tersebut agar tampil di halaman.
+
+
